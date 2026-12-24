@@ -2,45 +2,31 @@
 
 ![A Mac's screen shown on an iPhone, with a trackpad below it](images/lookah.png)
 
-See your Mac on your iPhone or iPad and control it with a trackpad, direct touch or a full keyboard. Lookah connects straight to your Mac. There is no account, no Lookah server in between, no ads and no analytics.
+See your Mac’s screen on your iPhone or iPad. Use a trackpad, direct touch or a keyboard to control it. Lookah connects directly over Wi-Fi or your private VPN.
 
-**[Download Lookah Host for Mac](https://lookah-remote-desktop.pages.dev/download/Lookah-Host.zip)** · [Setup and help](https://lookah-remote-desktop.pages.dev/#setup) · [Privacy policy](https://lookah-remote-desktop.pages.dev/privacy)
+**[Join TestFlight on iPhone or iPad](https://testflight.apple.com/join/zU8wR4nW)** · **[Download Lookah Host for Mac](https://lookah-remote-desktop.pages.dev/download/Lookah-Host.zip)** · [Setup and help](https://lookah-remote-desktop.pages.dev/#setup) · [Privacy](https://lookah-remote-desktop.pages.dev/privacy)
 
-## What you need
+## Get connected
 
-- A Mac with macOS 15 or later, running Lookah Host. It is notarized by Apple.
-- An iPhone or iPad with iOS or iPadOS 17 or later. The app comes through TestFlight, by invitation.
+1. On a Mac running macOS 15 or later, unzip Lookah Host, move it to Applications and open it. Allow Screen Recording and Accessibility under **Permissions**. In **Connection**, turn on **Show this Mac to nearby devices**.
+2. On an iPhone or iPad running iOS or iPadOS 17 or later, open the TestFlight link above. Install TestFlight if prompted, accept the invitation and install Lookah. Allow Local Network access.
+3. Connect both devices to the same Wi-Fi or private VPN. Tap your Mac under **Nearby computers**. If it isn’t listed, tap **+** → **Ask to connect** and enter the Mac’s private address.
+4. Compare the numbers on both screens. Decline any unexpected request or mismatched number. If they match, choose **Allow Once** or **Remember Device** on the Mac, then tap **Connect** on your iPhone or iPad.
 
-## Set up
+You can also use **Show QR code** on the Mac and **Scan pairing QR** in Lookah. A QR code works once and expires after 10 minutes. Keep it private.
 
-1. Download Lookah Host, drag it into your Applications folder and open it from there.
-2. Under Permissions, allow Screen Recording and Accessibility.
-3. Connect your iPhone or iPad to the same Wi-Fi network as your Mac.
-4. On the Mac, click Show QR code. In Lookah, tap Pair a computer, then Scan pairing QR, and scan it. Lookah connects as soon as it has paired.
+## Updating
 
-A pairing code works once, for one device, and expires after 10 minutes. Keep it private until it is used or has expired.
-
-## Updating from a version before 0.18.0
-
-Update both apps, then pair each iPhone and iPad again. Versions before 0.18.0 can't connect to 0.18.0. Do this while you are at your Mac, because the code appears on its screen.
-
-1. Update Lookah on your iPhone or iPad in the TestFlight app.
-2. On the Mac, quit Lookah Host, replace it in Applications with the new copy and open it.
-3. On the Mac, click Show QR code.
-4. In Lookah, tap your Mac's name. Under Pair again, tap Scan pairing QR and scan the code. Lookah connects.
-
-Repeat steps 3 and 4 with a new code for each device.
+Use Lookah 0.18.0 build 64 or later in TestFlight and Lookah Host 0.18.0 build 76 or later on your Mac. Quit the old Mac app before replacing it, then open the new copy. Existing 0.18.0 pairings carry over. When updating from a version before 0.18.0, update both apps and pair each iPhone or iPad again once.
 
 ## If a device is lost
 
-On the Mac, open Connection in Lookah Host, find the device under Paired devices and choose Remove. It can't connect again unless you pair it. Your other devices stay paired.
+Open **Connection** → **Paired devices** in Lookah Host and choose **Remove** beside that device. Your other devices stay paired.
 
 ## Report a problem
 
-Open an issue here and say what you did, what you expected and what happened instead. Issues are public, so leave out pairing codes, passwords, network addresses and screenshots of anything private.
+Send feedback from TestFlight or open an issue here. Tell us what you tried, what you expected and what happened. Issues are public. Leave out pairing codes, passwords, private network addresses and personal screenshots.
 
-The app's source code is not published here.
-
----
+The app’s source code is private.
 
 Lookah is an independent app and is not affiliated with Apple. Mac, iPhone and iPad are trademarks of Apple Inc.
