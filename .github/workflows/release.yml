@@ -1,0 +1,28 @@
+name: Publish a release
+
+# Runs when a new checksum file is added to the releases folder. It takes the
+# Mac download from the website and stops if it isn't the exact file expected.
+on:
+  push:
+    branches: [main]
+    paths: ['releases/*.sha256']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the download and publish it
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          version=$(ls releases/*.sha256 | sed -E 's|.*/(.*)\.sha256|\1|' | sort -V | tail -1)
+          curl -fsSLo Lookah-Host.zip https://lookah-remote-desktop.pages.dev/download/Lookah-Host.zip
+          cp "releases/$version.sha256" SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+          gh release create "v$version" Lookah-Host.zip SHA256SUMS.txt \
+            --target "$GITHUB_SHA" --title "Lookah Host $version" --notes-file "releases/$version.md"
