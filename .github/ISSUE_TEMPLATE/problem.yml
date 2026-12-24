@@ -22,5 +22,5 @@ body:
   - type: input
     id: version
     attributes:
-      label: Lookah version
-      description: On iPhone or iPad, it's in Lookah's help.
+      label: Lookah and Lookah Host versions
+      description: On iPhone or iPad, it's at the bottom of Lookah's help. On the Mac, it's at the bottom of Settings in Lookah Host.
