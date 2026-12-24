@@ -1,0 +1,26 @@
+name: Report a problem
+description: Something in Lookah or Lookah Host isn't working
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Please leave out pairing codes, passwords, network addresses and private screenshots.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: iPhone or iPad, and its iOS version
+  - type: input
+    id: mac
+    attributes:
+      label: macOS version
+  - type: input
+    id: version
+    attributes:
+      label: Lookah version
+      description: On iPhone or iPad, it's in Lookah's help.
